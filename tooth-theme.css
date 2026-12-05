@@ -113,8 +113,8 @@ button.choice,button.option,button.interaction-card,button.target,button.explore
   background:#d9e9e8;box-shadow:0 8px 20px #334d5616;
 }
 #screen1 [data-image="openingScene"] {
-  position:relative!important;inset:auto!important;grid-column:1 / -1;
-  width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:3 / 1;
+  position:relative!important;inset:auto!important;grid-column:1 / -1;justify-self:center;
+  width:min(100%, 820px)!important;height:auto!important;min-height:0!important;aspect-ratio:3 / 1;
   margin:0!important;border:1px solid #b9d0d1!important;border-radius:20px!important;
   box-shadow:0 8px 20px #334d5616!important;
 }
