@@ -108,13 +108,15 @@ button.choice,button.option,button.interaction-card,button.target,button.explore
 #screen2 .character-card .image-slot {width:clamp(105px,13vw,138px)!important;height:clamp(105px,13vw,138px)!important;min-height:0!important;}
 #screen2 .character-card {gap:8px 14px!important;align-items:center;}
 #screen1 .hero-grid > div:last-child {
-  position:relative;display:block!important;height:clamp(255px,34vh,330px);min-width:0;
+  position:relative;display:block!important;height:auto!important;min-width:0;
   overflow:hidden;border:1px solid #b9d0d1;border-radius:20px;
   background:#d9e9e8;box-shadow:0 8px 20px #334d5616;
 }
 #screen1 [data-image="openingScene"] {
-  position:absolute!important;inset:0;width:100%!important;height:100%!important;
-  margin:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+  position:relative!important;inset:auto!important;grid-column:1 / -1;
+  width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:3 / 1;
+  margin:0!important;border:1px solid #b9d0d1!important;border-radius:20px!important;
+  box-shadow:0 8px 20px #334d5616!important;
 }
 #screen1 [data-image="openingScene"] .image-media {object-fit:cover;}
 #screen1 [data-image="yabao"] {
