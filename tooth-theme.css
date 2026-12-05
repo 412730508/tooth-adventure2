@@ -114,10 +114,11 @@ button.choice,button.option,button.interaction-card,button.target,button.explore
 }
 #screen1 [data-image="openingScene"] {
   position:relative!important;inset:auto!important;grid-column:1 / -1;justify-self:center;
-  width:min(100%, 820px)!important;height:auto!important;min-height:0!important;aspect-ratio:3 / 1;
+  width:min(100%, 560px)!important;height:auto!important;min-height:0!important;aspect-ratio:3 / 1;
   margin:0!important;border:1px solid #b9d0d1!important;border-radius:20px!important;
   box-shadow:0 8px 20px #334d5616!important;
 }
+#screen1 .route-strip { display:none!important; }
 #screen1 [data-image="openingScene"] .image-media {object-fit:cover;}
 #screen1 [data-image="yabao"] {
   position:absolute!important;right:4%;bottom:3%;z-index:1;width:32%!important;height:58%!important;
